@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>會員資料｜逐夢假期 DJ TOUR</title>
+<link rel="stylesheet" href="assets/dj.css">
+</head>
+<body data-page="member">
+<main>
+  <section class="page-hero" style="padding:40px 0"><span style="position:absolute;inset:0;background:url('assets/img/r-bann1.jpg') center/cover;opacity:.22"></span>
+    <div class="wrap" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
+      <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:800">范</div>
+      <div style="flex:1"><h1 style="font-size:26px">范小姐，歡迎回來</h1><p style="margin-top:4px">逐夢金卡會員 · 回饋金餘額 NT$ 1,250</p></div>
+      <a class="btn" href="login.html">登出</a>
+    </div>
+  </section>
+
+  <div class="wrap" style="padding:30px 0 60px">
+    <nav class="member-tabs">
+      <a href="member.html">我的訂單</a>
+      <a href="profile.html" class="active">會員資料</a>
+      <a href="#">收藏行程</a>
+    </nav>
+
+    <form class="panel reveal" onsubmit="return false">
+      <h3 style="color:var(--coastal);font-size:18px;margin-bottom:18px">基本資料</h3>
+      <div class="form-grid">
+        <div class="form-field"><label>姓名</label><input type="text" value="范小姐"></div>
+        <div class="form-field"><label>性別</label><select><option>女</option><option>男</option><option>不透露</option></select></div>
+        <div class="form-field"><label>生日</label><input type="text" class="js-date" value="1990/05/12"></div>
+        <div class="form-field"><label>身分證字號</label><input type="text" value="A123****78"></div>
+        <div class="form-field"><label>Email</label><input type="email" value="fan@example.com"></div>
+        <div class="form-field"><label>手機</label><input type="tel" value="0912-345-678"></div>
+      </div>
+      <div class="form-field"><label>聯絡地址</label><input type="text" value="台南市永康區中華二路 266 巷 10 號"></div>
+
+      <h3 style="color:var(--coastal);font-size:18px;margin:26px 0 18px">緊急聯絡人</h3>
+      <div class="form-grid">
+        <div class="form-field"><label>姓名</label><input type="text" placeholder="緊急聯絡人姓名"></div>
+        <div class="form-field"><label>關係</label><input type="text" placeholder="例如：配偶 / 父母"></div>
+        <div class="form-field"><label>聯絡電話</label><input type="tel" placeholder="0900-000-000"></div>
+      </div>
+
+      <h3 style="color:var(--coastal);font-size:18px;margin:26px 0 18px">變更密碼</h3>
+      <div class="form-grid">
+        <div class="form-field"><label>目前密碼</label><input type="password" placeholder="••••••••"></div>
+        <div class="form-field"><label>新密碼</label><input type="password" placeholder="至少 8 碼"></div>
+      </div>
+
+      <div style="display:flex;gap:12px;margin-top:8px"><button class="btn btn-coastal">儲存變更</button><button class="btn btn-line" type="button">取消</button></div>
+    </form>
+  </div>
+</main>
+<script src="assets/dj.js"></script>
+</body>
+</html>

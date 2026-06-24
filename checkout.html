@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>填寫資料｜結帳｜逐夢假期 DJ TOUR</title>
+<link rel="stylesheet" href="assets/dj.css">
+</head>
+<body data-page="cart">
+<main>
+  <div class="wrap" style="padding-top:30px">
+    <div class="crumb" style="color:var(--muted)"><a href="index.html">首頁</a> / <a href="cart.html">購物車</a> / 填寫資料</div>
+    <h1 style="color:var(--coastal);font-size:30px">填寫資料</h1>
+    <div class="steps">
+      <div class="step done"><span class="num">✓</span>購物車</div><div class="step-line"></div>
+      <div class="step active"><span class="num">2</span>填寫資料</div><div class="step-line"></div>
+      <div class="step"><span class="num">3</span>確認訂單</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="split">
+      <form onsubmit="return false">
+        <div class="panel reveal" style="margin-bottom:22px">
+          <h3 style="color:var(--coastal);font-size:18px;margin-bottom:16px">訂購人資料</h3>
+          <div class="form-grid">
+            <div class="form-field"><label>姓名 *</label><input type="text" placeholder="與證件相符"></div>
+            <div class="form-field"><label>手機 *</label><input type="tel" placeholder="0900-000-000"></div>
+            <div class="form-field"><label>Email *</label><input type="email" placeholder="you@example.com"></div>
+            <div class="form-field"><label>聯絡市話</label><input type="tel" placeholder="06-0000000"></div>
+          </div>
+          <label style="display:flex;gap:8px;color:var(--muted);font-size:14px;margin-top:6px"><input type="checkbox" checked> 訂購人同時為旅客之一</label>
+        </div>
+        <div class="panel reveal">
+          <h3 style="color:var(--coastal);font-size:18px;margin-bottom:16px">旅客資料（2 位）</h3>
+          <div class="form-grid">
+            <div class="form-field"><label>旅客 1 中文姓名 *</label><input type="text"></div>
+            <div class="form-field"><label>身分證字號 *</label><input type="text"></div>
+            <div class="form-field"><label>生日 *</label><input type="text" class="js-date" placeholder="YYYY/MM/DD"></div>
+            <div class="form-field"><label>護照英文姓名</label><input type="text" placeholder="出國行程必填"></div>
+          </div>
+          <hr style="border:0;border-top:1px solid var(--line);margin:8px 0 18px">
+          <div class="form-grid">
+            <div class="form-field"><label>旅客 2 中文姓名 *</label><input type="text"></div>
+            <div class="form-field"><label>身分證字號 *</label><input type="text"></div>
+            <div class="form-field"><label>生日 *</label><input type="text" class="js-date" placeholder="YYYY/MM/DD"></div>
+            <div class="form-field"><label>護照英文姓名</label><input type="text"></div>
+          </div>
+          <div class="form-field"><label>備註 / 特殊需求</label><textarea placeholder="例如：素食、機上選位、行動不便需協助"></textarea></div>
+        </div>
+      </form>
+
+      <aside class="panel summary reveal">
+        <h3 style="color:var(--coastal);font-size:18px;margin-bottom:12px">確認旅遊項目</h3>
+        <div style="display:flex;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line)">
+          <img src="assets/img/r-travel.jpg" alt="北海道" style="width:80px;height:60px;object-fit:cover;border-radius:8px">
+          <div><b style="font-size:14px">北海道雪季溫泉五日</b><div style="color:var(--muted);font-size:13px">07/12 · 雙人房 × 2</div></div>
+        </div>
+        <div class="sum-row" style="margin-top:10px"><span>行程小計</span><span>NT$ 105,600</span></div>
+        <div class="sum-row"><span>會員折扣</span><span style="color:#1f8b4c">− NT$ 3,000</span></div>
+        <div class="sum-row total"><span>應付金額</span><b>NT$ 102,600</b></div>
+        <a class="btn btn-coastal" href="confirm.html" style="width:100%;margin-top:18px">下一步：確認訂單</a>
+        <a class="sec-more" href="cart.html" style="display:block;text-align:center;margin-top:14px">‹ 返回購物車</a>
+      </aside>
+    </div>
+  </div>
+</main>
+<script src="assets/dj.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>確認訂單｜結帳｜逐夢假期 DJ TOUR</title>
+<link rel="stylesheet" href="assets/dj.css">
+</head>
+<body data-page="cart">
+<main>
+  <div class="wrap" style="padding-top:30px">
+    <div class="crumb" style="color:var(--muted)"><a href="index.html">首頁</a> / <a href="cart.html">購物車</a> / 確認訂單</div>
+    <h1 style="color:var(--coastal);font-size:30px">確認訂單</h1>
+    <div class="steps">
+      <div class="step done"><span class="num">✓</span>購物車</div><div class="step-line"></div>
+      <div class="step done"><span class="num">✓</span>填寫資料</div><div class="step-line"></div>
+      <div class="step active"><span class="num">3</span>確認訂單</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <div class="panel reveal" style="margin-bottom:22px">
+          <h3 style="color:var(--coastal);font-size:18px;margin-bottom:14px">訂購人</h3>
+          <div class="info-row" style="padding-top:0;border-bottom:0"><div><b>范小姐</b><span>0912-345-678 · fan@example.com</span></div></div>
+        </div>
+        <div class="panel reveal" style="margin-bottom:22px">
+          <h3 style="color:var(--coastal);font-size:18px;margin-bottom:14px">旅遊項目</h3>
+          <div class="cart-item" style="border-bottom:0;padding:0">
+            <img src="assets/img/r-travel.jpg" alt="北海道">
+            <div><h3>北海道雪季溫泉五日</h3><p class="ci-meta">出發 2026/07/12 · 5 天 · 雙人房 × 2</p>
+              <p class="ci-meta">旅客：范小姐、范先生</p></div>
+            <div style="text-align:right;color:var(--coastal);font-weight:800">NT$ 85,800</div>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3 style="color:var(--coastal);font-size:18px;margin-bottom:12px">付款方式</h3>
+          <label style="display:flex;gap:10px;padding:12px;border:1.5px solid var(--coastal);border-radius:10px;margin-bottom:10px;cursor:pointer"><input type="radio" name="pay" checked> 信用卡線上刷卡（一次付清 / 分期）</label>
+          <label style="display:flex;gap:10px;padding:12px;border:1.5px solid var(--line);border-radius:10px;margin-bottom:10px;cursor:pointer"><input type="radio" name="pay"> ATM 虛擬帳號轉帳</label>
+          <label style="display:flex;gap:10px;padding:12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer"><input type="radio" name="pay"> 臨櫃付款</label>
+          <div class="form-field" style="margin-top:16px"><label>發票</label>
+            <select><option>個人電子發票（手機條碼）</option><option>捐贈發票</option><option>公司統編</option></select></div>
+        </div>
+      </div>
+
+      <aside class="panel summary reveal">
+        <h3 style="color:var(--coastal);font-size:18px;margin-bottom:12px">金額明細</h3>
+        <div class="sum-row"><span>行程小計</span><span>NT$ 105,600</span></div>
+        <div class="sum-row"><span>會員折扣</span><span style="color:#1f8b4c">− NT$ 3,000</span></div>
+        <div class="sum-row total"><span>應付金額</span><b>NT$ 102,600</b></div>
+        <label style="display:flex;gap:8px;color:var(--muted);font-size:13px;margin:16px 0"><input type="checkbox"> 我已詳閱並同意<a href="#" style="color:var(--coastal)">旅遊定型化契約</a>條款</label>
+        <a class="btn btn-coastal" href="#" style="width:100%">送出訂單並付款</a>
+        <p class="form-hint" style="text-align:center;margin-top:10px">送出後將導向金流付款頁面</p>
+        <a class="sec-more" href="checkout.html" style="display:block;text-align:center;margin-top:12px">‹ 返回上一步</a>
+      </aside>
+    </div>
+  </div>
+</main>
+<script src="assets/dj.js"></script>
+</body>
+</html>

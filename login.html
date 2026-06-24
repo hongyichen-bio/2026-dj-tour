@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登入 / 註冊｜逐夢假期 DJ TOUR</title>
+<link rel="stylesheet" href="assets/dj.css">
+</head>
+<body data-page="login">
+<main>
+  <section class="auth-wrap wrap">
+    <div class="auth-card reveal">
+      <h1>歡迎回來</h1>
+      <p class="sub">登入逐夢假期會員，管理訂單與專屬優惠</p>
+
+      <div class="auth-tabs"><button class="active">登入</button><button>註冊</button></div>
+
+      <div class="social-login">
+        <button type="button" class="sl-btn sl-google">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M23 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.2a5.3 5.3 0 0 1-2.3 3.48v2.9h3.7C21.7 18.9 23 15.9 23 12.27Z"/><path fill="#34A853" d="M12 23.5c3.1 0 5.7-1.03 7.6-2.78l-3.7-2.9c-1.03.7-2.35 1.1-3.9 1.1-3 0-5.55-2.03-6.46-4.76H1.7v2.99A11.5 11.5 0 0 0 12 23.5Z"/><path fill="#FBBC05" d="M5.54 14.16a6.9 6.9 0 0 1 0-4.32V6.85H1.7a11.5 11.5 0 0 0 0 10.3l3.84-3Z"/><path fill="#EA4335" d="M12 4.75c1.69 0 3.2.58 4.4 1.72l3.28-3.28A11.5 11.5 0 0 0 1.7 6.85l3.84 3C6.45 7.12 9 5.09 12 5.09Z"/></svg>
+          使用 Google 登入
+        </button>
+        <button type="button" class="sl-btn sl-line">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff"><path d="M12 2C6.5 2 2 5.6 2 10c0 3.9 3.5 7.2 8.3 7.9.3.07.7.2.8.5.07.27.05.7.02.97l-.13.8c-.04.24-.2.93.82.5 1.02-.43 5.5-3.24 7.5-5.55C20.6 13.6 22 11.9 22 10c0-4.4-4.5-8-10-8Zm-3.7 10.7H6.4c-.27 0-.5-.22-.5-.5V8.4c0-.27.23-.5.5-.5s.5.23.5.5v3.3h1.4c.28 0 .5.22.5.5s-.22.5-.5.5Zm2-.5c0 .28-.22.5-.5.5s-.5-.22-.5-.5V8.4c0-.27.22-.5.5-.5s.5.23.5.5v3.8Zm4.3 0c0 .22-.14.4-.35.47a.5.5 0 0 1-.56-.18l-1.94-2.64v2.35c0 .28-.23.5-.5.5a.5.5 0 0 1-.5-.5V8.4c0-.21.14-.4.35-.47a.5.5 0 0 1 .56.18l1.94 2.64V8.4c0-.27.22-.5.5-.5s.5.23.5.5v3.8Zm3.2-2.4c.27 0 .5.23.5.5s-.23.5-.5.5h-1.4v.9h1.4c.27 0 .5.23.5.5s-.23.5-.5.5h-1.9a.5.5 0 0 1-.5-.5V8.4c0-.27.23-.5.5-.5h1.9c.27 0 .5.23.5.5s-.23.5-.5.5h-1.4v.9h1.4Z"/></svg>
+          使用 Line 登入
+        </button>
+      </div>
+
+      <div class="divider">或用 Email 登入</div>
+
+      <form onsubmit="return false">
+        <div class="form-field"><label>Email</label><input type="email" placeholder="you@example.com"></div>
+        <div class="form-field"><label>密碼</label><input type="password" placeholder="請輸入密碼"></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-bottom:18px">
+          <label style="display:flex;gap:6px;color:var(--muted);cursor:pointer"><input type="checkbox"> 記住我</label>
+          <a href="#" style="color:var(--coastal)">忘記密碼？</a>
+        </div>
+        <button class="btn btn-coastal" style="width:100%">登入</button>
+      </form>
+      <p class="form-hint" style="text-align:center;margin-top:16px">還沒有帳號？<a href="#" style="color:var(--coastal);font-weight:700">立即註冊</a></p>
+    </div>
+  </section>
+</main>
+<script src="assets/dj.js"></script>
+</body>
+</html>

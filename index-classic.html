@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>逐夢假期 DJ TOUR｜每一步，都是向夢想前進</title>
+<link rel="stylesheet" href="assets/dj.css">
+</head>
+<body data-page="home2">
+<main>
+
+  <!-- Hero（無 banner 版）：深色搜尋主視覺 -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image:url('assets/img/ph-b1.svg')"></div>
+    <div class="hero-inner wrap">
+      <div class="hero-head">
+        <h1>夢想<span class="accent">啟程</span>，從這裡開始</h1>
+        <p>輸入想去的地方，讓我們替你規劃整趟旅程。</p>
+      </div>
+      <div class="search">
+        <div class="search-tab">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+          旅遊查詢
+        </div>
+        <div class="search-body">
+          <div class="search-grid">
+            <div class="field"><label>出發城市</label>
+              <select><option>出發城市不限</option><option>TPE-桃園</option><option>TPE-台北</option><option>KHH-高雄</option><option>TSA-松山</option><option>KLU-基隆</option><option>TNN-台南</option><option>RMQ-台中</option></select></div>
+            <div class="field dest-field"><label>目的地</label>
+              <button type="button" class="dest-trigger" id="destTrigger">目的地不限</button>
+              <div class="dest-panel" id="destPanel"><div class="dest-tabs" id="destTabs"></div><div class="dest-list" id="destList"></div></div></div>
+            <div class="field"><label>出發日期區間</label>
+              <input type="text" class="js-daterange" placeholder="選擇出發 ～ 回程"></div>
+            <div class="field"><label>旅遊天數</label>
+              <select><option>旅遊天數不限</option><option>1 天</option><option>2 天</option><option>3 天</option><option>4 天</option><option>5 天</option><option>6 天</option><option>7 天</option><option>8 天</option><option>9 天</option><option>10 天</option><option>10 天以上</option></select></div>
+            <div class="field"><label>旅遊預算</label>
+              <select><option>旅遊預算不限</option><option>一萬元以下</option><option>1~2 萬</option><option>2~4 萬</option><option>4~8 萬</option><option>8 萬以上</option></select></div>
+            <div class="field"><label>關鍵字</label><input type="text" placeholder="請輸入關鍵字"></div>
+          </div>
+          <div class="search-foot">
+            <div class="seg"><button type="button" class="seg-btn active">以行程分類搜尋</button><button type="button" class="seg-btn">以每日行程搜尋</button></div>
+            <div class="sort">排序<label><input type="radio" name="sort" checked> 依出發日期</label><label><input type="radio" name="sort"> 依售價</label></div>
+            <a class="btn search-go" href="domestic.html">搜尋</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主題快捷 -->
+  <section class="sec wrap">
+    <div class="sec-head reveal"><div><h2>想怎麼玩？</h2><p>挑一個主題，直接看適合你的行程。</p></div></div>
+    <div class="themes reveal">
+      <a class="theme" href="abroad.html"><span class="emoji">🗾</span><b>日韓</b></a>
+      <a class="theme" href="abroad.html"><span class="emoji">🏝️</span><b>海島</b></a>
+      <a class="theme" href="abroad.html"><span class="emoji">🏔️</span><b>歐洲</b></a>
+      <a class="theme" href="abroad.html"><span class="emoji">🚢</span><b>遊輪</b></a>
+      <a class="theme" href="domestic.html"><span class="emoji">⛰️</span><b>國內</b></a>
+      <a class="theme" href="abroad.html"><span class="emoji">🎒</span><b>自由行</b></a>
+    </div>
+  </section>
+
+  <!-- 本月熱門行程 -->
+  <section class="sec wrap" id="popular" style="padding-top:0">
+    <div class="sec-head reveal"><div><h2>本月熱門行程</h2><p>大家都在搶的人氣團，售完不補。</p></div><a class="sec-more" href="domestic.html">看更多 ›</a></div>
+    <div class="tour-grid reveal">
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-travel.jpg" alt="北海道雪季溫泉"><span class="tc-tag">日本</span><span class="tc-days">5 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">北海道雪季溫泉五日</h3><p class="tc-meta">最近出發 07/12 · 長榮直飛</p><div class="tc-foot"><span class="tc-price">NT$ <b>42,900</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-bann3.jpg" alt="帛琉跳島潛旅"><span class="tc-tag">海島</span><span class="tc-days">4 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">帛琉跳島潛旅四日</h3><p class="tc-meta">最近出發 07/05 · 含船潛</p><div class="tc-foot"><span class="tc-price">NT$ <b>38,500</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-travel.jpg" alt="花蓮太魯閣"><span class="tc-tag">台灣</span><span class="tc-days">3 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">花蓮太魯閣縱谷三日</h3><p class="tc-meta">最近出發 06/28 · 在地嚮導</p><div class="tc-foot"><span class="tc-price">NT$ <b>8,800</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-busan.jpg" alt="首爾賞楓"><span class="tc-tag">韓國</span><span class="tc-days">5 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">首爾賞楓自由配五日</h3><p class="tc-meta">最近出發 11/15 · 機加酒</p><div class="tc-foot"><span class="tc-price">NT$ <b>36,900</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+    </div>
+  </section>
+
+  <!-- 品牌理念 + slogan -->
+  <section class="philo">
+    <div class="wrap reveal">
+      <p class="philo-eyebrow">DJ TOUR · 逐夢假期</p>
+      <p class="philo-lead">DJ，是 Dream Journey，<br>一段從想像出發、走向現實的旅程。</p>
+      <p class="philo-body">每一趟旅行，都不只是抵達一個地方，而是完成一段屬於自己的故事。從出發的那一刻開始。</p>
+      <h2 class="slogan">每一步，<span class="adv">都是向夢想前進</span></h2>
+      <svg class="flightpath" viewBox="0 0 600 40" fill="none" aria-hidden="true"><path class="fp-line" d="M10 32 C 170 32, 300 10, 470 14 C 540 15, 575 14, 590 12"/><circle class="fp-plane" cx="590" cy="12" r="4.5" fill="#F4A773"/></svg>
+    </div>
+  </section>
+
+  <!-- 國內旅遊 -->
+  <section class="sec wrap" id="domestic-preview">
+    <div class="sec-head reveal"><div><h2>國內旅遊</h2><p>不用出國，也能玩得很深。</p></div><a class="sec-more" href="domestic.html">看全部國內行程 ›</a></div>
+    <div class="tour-grid reveal">
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-bann3.jpg" alt="澎湖花火"><span class="tc-tag">離島</span><span class="tc-days">3 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">澎湖跳島花火三日</h3><p class="tc-meta">最近出發 07/02 · 含機票</p><div class="tc-foot"><span class="tc-price">NT$ <b>9,900</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-travel.jpg" alt="阿里山森鐵"><span class="tc-tag">台灣</span><span class="tc-days">2 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">阿里山森鐵雲海二日</h3><p class="tc-meta">每週四、六出發</p><div class="tc-foot"><span class="tc-price">NT$ <b>6,480</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-taitung.jpg" alt="台東熱氣球"><span class="tc-tag">台灣</span><span class="tc-days">3 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">台東熱氣球縱谷三日</h3><p class="tc-meta">最近出發 08/09 · 含住宿</p><div class="tc-foot"><span class="tc-price">NT$ <b>11,200</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-bann3.jpg" alt="馬祖藍眼淚"><span class="tc-tag">離島</span><span class="tc-days">3 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">馬祖藍眼淚追淚三日</h3><p class="tc-meta">最近出發 06/26 · 季節限定</p><div class="tc-foot"><span class="tc-price">NT$ <b>13,500</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-travel.jpg" alt="花蓮太魯閣"><span class="tc-tag">台灣</span><span class="tc-days">3 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">花蓮太魯閣縱谷三日</h3><p class="tc-meta">最近出發 06/28 · 在地嚮導</p><div class="tc-foot"><span class="tc-price">NT$ <b>8,800</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-bann3.jpg" alt="墾丁"><span class="tc-tag">台灣</span><span class="tc-days">2 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">墾丁陽光海岸二日</h3><p class="tc-meta">每週五出發 · 含早餐</p><div class="tc-foot"><span class="tc-price">NT$ <b>5,980</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-sunmoonlake.jpg" alt="日月潭"><span class="tc-tag">台灣</span><span class="tc-days">2 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">日月潭環湖慢旅二日</h3><p class="tc-meta">最近出發 07/06 · 湖景飯店</p><div class="tc-foot"><span class="tc-price">NT$ <b>7,200</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-travel.jpg" alt="宜蘭"><span class="tc-tag">台灣</span><span class="tc-days">2 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">宜蘭礁溪溫泉二日</h3><p class="tc-meta">每日出發 · 親子友善</p><div class="tc-foot"><span class="tc-price">NT$ <b>6,800</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+    </div>
+  </section>
+
+  <!-- 國外旅遊 -->
+  <section class="sec alt"><div class="wrap">
+    <div class="sec-head reveal"><div><h2>國外旅遊</h2><p>從鄰近的日韓到遠方的歐洲，帶你走得更遠。</p></div><a class="sec-more" href="abroad.html">看全部國外行程 ›</a></div>
+    <div class="tour-grid reveal">
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-busan.jpg" alt="東京迪士尼"><span class="tc-tag">日本</span><span class="tc-days">5 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">東京迪士尼親子五日</h3><p class="tc-meta">最近出發 07/20 · 含門票</p><div class="tc-foot"><span class="tc-price">NT$ <b>39,800</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-busan.jpg" alt="釜山慶州"><span class="tc-tag">韓國</span><span class="tc-days">4 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">釜山慶州古城四日</h3><p class="tc-meta">最近出發 09/10 · 五星住宿</p><div class="tc-foot"><span class="tc-price">NT$ <b>21,900</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-bann3.jpg" alt="峇里島 Villa"><span class="tc-tag">海島</span><span class="tc-days">5 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">峇里島 Villa 渡假五日</h3><p class="tc-meta">最近出發 08/03 · 獨棟泳池</p><div class="tc-foot"><span class="tc-price">NT$ <b>28,600</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-italy.jpg" alt="瑞士阿爾卑斯"><span class="tc-tag">歐洲</span><span class="tc-days">10 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">瑞士阿爾卑斯雙峰十日</h3><p class="tc-meta">最近出發 10/05 · 含登山火車</p><div class="tc-foot"><span class="tc-price">NT$ <b>128,000</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-travel.jpg" alt="北海道"><span class="tc-tag">日本</span><span class="tc-days">5 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">北海道雪季溫泉五日</h3><p class="tc-meta">最近出發 07/12 · 長榮直飛</p><div class="tc-foot"><span class="tc-price">NT$ <b>42,900</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-busan.jpg" alt="首爾"><span class="tc-tag">韓國</span><span class="tc-days">5 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">首爾賞楓自由配五日</h3><p class="tc-meta">最近出發 11/15 · 機加酒</p><div class="tc-foot"><span class="tc-price">NT$ <b>36,900</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-italy.jpg" alt="義大利"><span class="tc-tag">歐洲</span><span class="tc-days">9 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">義大利經典三城九日</h3><p class="tc-meta">最近出發 09/22 · 含早餐</p><div class="tc-foot"><span class="tc-price">NT$ <b>96,800</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+      <article class="tour-card"><div class="tc-media"><img src="assets/img/r-bann3.jpg" alt="遊輪"><span class="tc-tag">遊輪</span><span class="tc-days">6 天</span></div>
+        <div class="tc-body"><h3 class="tc-title">沖繩公主遊輪六日</h3><p class="tc-meta">最近出發 08/15 · 基隆出發</p><div class="tc-foot"><span class="tc-price">NT$ <b>32,500</b><i>起</i></span><a class="btn tc-cart" href="cart.html">加入購物車</a></div></div></article>
+    </div>
+  </div></section>
+
+  <!-- 為什麼選逐夢 -->
+  <section class="sec wrap">
+    <div class="sec-head reveal"><div><h2>為什麼選逐夢</h2><p>大仁哥親自走過、親自挑過的每一條路線。</p></div></div>
+    <div class="why-grid reveal">
+      <div class="why"><div class="n">01</div><h3>親自走過才上架</h3><p>每一條路線都由大仁哥實地走過、住過、吃過，不上架沒把握的行程。</p></div>
+      <div class="why"><div class="n">02</div><h3>在地嚮導帶路</h3><p>不只是到此一遊，配合在地嚮導，帶你走進真正值得停留的地方。</p></div>
+      <div class="why"><div class="n">03</div><h3>透明定價・專人諮詢</h3><p>價格清楚、沒有隱藏費用；行前有專人為你確認每個細節。</p></div>
+    </div>
+  </section>
+
+  <!-- 諮詢 CTA -->
+  <section class="cta"><div class="wrap inner">
+    <div class="reveal"><h2>逐夢假期，許你一個旅遊夢</h2><p>把下一趟旅行交給我們。先聊聊你想去哪裡，其餘的我們來安排。</p></div>
+    <a class="btn" href="contact.html">立即諮詢</a>
+  </div></section>
+
+</main>
+<script src="assets/dj.js"></script>
+</body>
+</html>
