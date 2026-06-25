@@ -24,7 +24,7 @@
       '<path id="dj-j-route" pathLength="100" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="'+J+'"/>'+
       '<path id="dj-j-comet" pathLength="100" fill="none" stroke="#F4A773" stroke-width="5" stroke-linecap="round" d="'+J+'"/>'+
     '</svg></div>'+
-    '<div class="loader-word"><b>逐夢假期</b><span class="latin"><i class="dream">Dream</i> <i class="journey">Journey</i></span></div>';
+    '<div class="loader-word"><img class="lw-zh" src="assets/dj-word-zh.svg" alt="逐夢假期"><img class="lw-en" src="assets/dj-word-en.svg" alt="Dream Journey"></div>';
   document.body.prepend(loader);
   }
 
@@ -39,7 +39,7 @@
   header.className = 'site';
   header.innerHTML =
     '<div class="wrap"><nav>'+
-      '<a class="brand" href="index.html">'+markLight+'逐夢假期</a>'+
+      '<a class="brand" href="index.html"><img class="brand-logo" src="assets/dj-logo-text.png" alt="逐夢假期 Dream Journey"></a>'+
       '<input type="checkbox" id="navtoggle" hidden>'+
       '<div class="nav-right">'+
         '<div class="navlinks">'+
@@ -70,7 +70,7 @@
   footer.className = 'site';
   footer.innerHTML =
     '<div class="wrap"><div class="cols">'+
-      '<div><div class="foot-brand">'+markLight.replace('width="46" height="34"','width="50" height="37"')+'逐夢假期</div>'+
+      '<div><div class="foot-brand"><img class="foot-logo" src="assets/dj-logo-foot.png" alt="逐夢假期 Dream Journey"></div>'+
         '<p style="max-width:30ch">南寶旅行社有限公司 / 逐夢假期。用自己的標準，帶你去真正值得去的地方。</p></div>'+
       '<div><h4>探索</h4><ul><li><a href="domestic.html">國內旅遊</a></li><li><a href="abroad.html">國外旅遊</a></li><li><a href="events.html">最新活動</a></li><li><a href="faq.html">常見問題</a></li></ul></div>'+
       '<div><h4>會員服務</h4><ul><li><a href="login.html">登入 / 註冊</a></li><li><a href="member.html">會員中心</a></li><li><a href="member.html">我的訂單</a></li><li><a href="cart.html">購物車</a></li></ul></div>'+
