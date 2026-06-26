@@ -13,7 +13,7 @@
 
   // ---- Loader (僅首頁顯示完整動畫；其他頁不顯示，換頁不卡) ----
   var loader = null;
-  if(P==='home'||P==='home2'){
+  if(P==='home'||P==='home2'||P==='homefilm'){
   loader = document.createElement('div');
   loader.id = 'loader';
   loader.setAttribute('role','status');
@@ -30,7 +30,7 @@
 
   // ---- Header ----
   var LINKS = [
-    ['home','首頁 1','index.html'],['home2','首頁 2','index-classic.html'],['domestic','國內旅遊','domestic.html'],
+    ['home','首頁 A','index.html'],['homefilm','首頁 B','index-film.html'],['domestic','國內旅遊','domestic.html'],
     ['abroad','國外旅遊','abroad.html'],['events','最新活動','events.html'],
     ['faq','常見問題','faq.html'],['contact','聯絡我們','contact.html']
   ];

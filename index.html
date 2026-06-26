@@ -98,14 +98,25 @@
     </div>
   </section>
 
-  <!-- 品牌理念 + slogan -->
+  <!-- 品牌理念 + slogan + 形象影片 -->
   <section class="philo">
-    <div class="wrap reveal">
-      <p class="philo-eyebrow">DJ TOUR · 逐夢假期</p>
-      <p class="philo-lead">DJ，是 Dream Journey，<br>一段從想像出發、走向現實的旅程。</p>
-      <p class="philo-body">每一趟旅行，都不只是抵達一個地方，而是完成一段屬於自己的故事。從出發的那一刻開始。</p>
-      <h2 class="slogan">每一步，<span class="adv">都是向夢想前進</span></h2>
-      <svg class="flightpath" viewBox="0 0 600 40" fill="none" aria-hidden="true"><path class="fp-line" d="M10 32 C 170 32, 300 10, 470 14 C 540 15, 575 14, 590 12"/><circle class="fp-plane" cx="590" cy="12" r="4.5" fill="#F4A773"/></svg>
+    <div class="wrap philo-split">
+      <div class="philo-copy reveal">
+        <p class="philo-eyebrow">DJ TOUR · 逐夢假期</p>
+        <p class="philo-lead">DJ，是 Dream Journey，<br>一段從想像出發、走向現實的旅程。</p>
+        <p class="philo-body">每一趟旅行，都不只是抵達一個地方，而是完成一段屬於自己的故事。從出發的那一刻開始。</p>
+        <h2 class="slogan">每一步，<span class="adv">都是向夢想前進</span></h2>
+        <svg class="flightpath" viewBox="0 0 600 40" fill="none" aria-hidden="true"><path class="fp-line" d="M10 32 C 170 32, 300 10, 470 14 C 540 15, 575 14, 590 12"/><circle class="fp-plane" cx="590" cy="12" r="4.5" fill="#F4A773"/></svg>
+      </div>
+      <div class="philo-video reveal">
+        <button class="video-thumb" type="button" data-vid="https://youtu.be/v_oyld0bKIQ?si=qQe_KJc9hPPAhsgP" aria-label="播放逐夢假期形象影片">
+          <img src="assets/img/r-travel.jpg" alt="逐夢假期形象影片封面">
+          <span class="vt-scrim"></span>
+          <span class="vt-tag">FILM</span>
+          <span class="vt-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span>
+          <span class="vt-label"><b>逐夢假期 ・ 品牌形象影片</b><em>看見我們怎麼帶你去旅行 · 02:14</em></span>
+        </button>
+      </div>
     </div>
   </section>
 
@@ -172,6 +183,38 @@
   </div></section>
 
 </main>
+
+<!-- 形象影片 Lightbox：點縮圖才載入 iframe（lazy）。客戶提供 YouTube 影片 ID 後替換上方 .video-thumb 的 data-vid -->
+<div class="vlightbox" id="vlightbox" aria-hidden="true">
+  <button class="vl-close" type="button" aria-label="關閉影片">×</button>
+  <div class="vl-frame"><div class="vl-ratio" id="vlMount"></div></div>
+</div>
+
 <script src="assets/dj.js"></script>
+<script>
+(function(){
+  var lb=document.getElementById('vlightbox'),mount=document.getElementById('vlMount');
+  var thumb=document.querySelector('.video-thumb'),x=lb&&lb.querySelector('.vl-close');
+  if(!lb||!thumb)return;
+  // 從任意 YouTube 連結（youtu.be / watch?v= / embed / shorts）或純影片碼抽出 11 碼 ID
+  function ytId(s){
+    s=(s||'').trim();
+    var m=s.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([A-Za-z0-9_-]{11})/);
+    if(m)return m[1];
+    return /^[A-Za-z0-9_-]{11}$/.test(s)?s:'';
+  }
+  function open(){
+    var id=ytId(thumb.getAttribute('data-vid'));
+    if(!id)return;
+    mount.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="逐夢假期形象影片" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>';
+    lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+  }
+  function close(){lb.classList.remove('open');lb.setAttribute('aria-hidden','true');mount.innerHTML='';document.body.style.overflow='';}
+  thumb.addEventListener('click',open);
+  x.addEventListener('click',close);
+  lb.addEventListener('click',function(e){if(e.target===lb)close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('open'))close();});
+})();
+</script>
 </body>
 </html>
