@@ -5,6 +5,34 @@
   'use strict';
   var P = (document.body && document.body.dataset.page) || '';
 
+  // ---- favicon + og/meta（統一注入每頁 <head>）----
+  (function(){
+    var FB='assets/favicon/';
+    function esc(s){return (s||'').replace(/"/g,'&quot;');}
+    var title=document.title||'逐夢假期 DJ TOUR';
+    var desc='逐夢假期 DJ TOUR ・ 用自己的標準，帶你去真正值得去的地方。國內外旅遊、客製包團、遊輪行程。';
+    var head=document.head, html=
+      '<link rel="icon" type="image/svg+xml" href="'+FB+'favicon.svg">'+
+      '<link rel="icon" type="image/png" sizes="96x96" href="'+FB+'favicon-96x96.png">'+
+      '<link rel="shortcut icon" href="'+FB+'favicon.ico">'+
+      '<link rel="apple-touch-icon" sizes="180x180" href="'+FB+'apple-touch-icon.png">'+
+      '<link rel="manifest" href="'+FB+'site.webmanifest">'+
+      '<meta name="theme-color" content="#235e73">'+
+      '<meta name="description" content="'+esc(desc)+'">'+
+      '<meta property="og:type" content="website">'+
+      '<meta property="og:site_name" content="逐夢假期 DJ TOUR">'+
+      '<meta property="og:title" content="'+esc(title)+'">'+
+      '<meta property="og:description" content="'+esc(desc)+'">'+
+      '<meta property="og:image" content="assets/og-image.png">'+
+      '<meta property="og:image:width" content="487">'+
+      '<meta property="og:image:height" content="573">'+
+      '<meta name="twitter:card" content="summary_large_image">'+
+      '<meta name="twitter:title" content="'+esc(title)+'">'+
+      '<meta name="twitter:description" content="'+esc(desc)+'">'+
+      '<meta name="twitter:image" content="assets/og-image.png">';
+    if(head) head.insertAdjacentHTML('beforeend', html);
+  })();
+
   var LOGO_PATHS =
     '<path id="P_D" fill="@D" d="M228.73,87.28C238.83,29.63,187.36,0,139.78,0h-57.95l-5.8,43.66c8.37,7.17,16.73,20.62,12.03,44.76-4.7,24.18-18.29,37.63-29.44,44.8l-11.33,43.78h68.24c53.62,0,103.27-27.79,113.19-89.71ZM126.88,136.26h-11.34s8.86-20.74,14.08-47.62,4.17-46.29,4.17-46.29h11.34c29.64.42,53.17,15.55,48.27,45.27-5.93,32.86-35.55,49.06-66.53,48.63Z"/>'+
     '<path id="P_S" fill="#7cb3c4" d="M103.88,88.5c-9.09,46.76-32.68,85.05-53.72,88.22-.98.2-1.93.27-2.88.27-14.31,0-23.5-17.21-25.4-42.92l7.74,4.35c2.64,1.53,5.78,2.31,9.07,2.31,2.67,0,5.39-.51,8.06-1.53,3-1.14,7.21-3.02,11.87-6,11.15-7.17,24.74-20.62,29.44-44.8,4.69-24.14-3.67-37.59-12.03-44.76-3.5-2.98-6.96-4.9-9.53-6.04-2.28-.98-9.31-2.85-17.44.78l-9.39,4.35C51.56,17.13,67.43,0,81.7,0c.94,0,1.87.08,2.77.27,19.8,3.17,28.51,41.47,19.42,88.22Z"/>'+
