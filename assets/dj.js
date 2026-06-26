@@ -30,7 +30,7 @@
 
   // ---- Header ----
   var LINKS = [
-    ['home','首頁 A','index.html'],['homefilm','首頁 B','index-film.html'],['domestic','國內旅遊','domestic.html'],
+    ['home','首頁','index.html'],['domestic','國內旅遊','domestic.html'],
     ['abroad','國外旅遊','abroad.html'],['events','最新活動','events.html'],
     ['faq','常見問題','faq.html'],['contact','聯絡我們','contact.html']
   ];
